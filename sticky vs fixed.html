@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+  <head>
+    <title>sticky vs fixed</title>
+    <style>
+      .btn-whatsapp {
+        position: fixed;
+        z-index: 999;
+        background-color: green;
+        bottom: 20px;
+        right: 20px;
+        padding: 20px;
+        border-radius: 50%;
+        font-weight: bold;
+        color: white;
+      }
+
+      .navbar {
+        position: sticky;
+        top: 0px;
+        z-index: 100;
+        padding: 20px;
+        font-weight: bold;
+        color: white;
+        background-color: black;
+      }
+
+      .kotak {
+        width: 400px;
+        height: 400px;
+        background-color: yellow;
+      }
+
+      .kotak2 {
+        width: 400px;
+        height: 400px;
+        background-color: orangered;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="navbar">Menu Atas</div>
+    <div class="kotak"></div>
+    <div class="kotak2"></div>
+    <div class="kotak"></div>
+    <div class="kotak2"></div>
+    <div class="btn-whatsapp">WA</div>
+  </body>
+</html>

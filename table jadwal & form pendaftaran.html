@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+  <head>
+    <title></title>
+  </head>
+  <body>
+    <h2>Jadwal sesi belajar</h2>
+    <table border="1">
+      <tr>
+        <th>hari</th>
+        <th>sesi</th>
+        <th>materi</th>
+      </tr>
+      <tr>
+        <td rowspan="2">sabtu</td>
+        <td>pagi</td>
+        <td>pengenalan form & atribute</td>
+      </tr>
+      <tr>
+        <td>siang</td>
+        <td>merancang input pilihan</td>
+      </tr>
+      <tr>
+        <td colspan="3" style="text-align: center">istirahat bersama</td>
+      </tr>
+    </table>
+
+    <h2>Form gabung bootcamp</h2>
+    <form action="daftar.php" method="post">
+      <p><label for="name">Nama lengkap</label></p>
+      <input type="text" id="name" placeholder="contoh faozan" />
+      <p><label for="email">Email aktif</label></p>
+      <input
+        type="email"
+        name="email"
+        id="email"
+        placeholder="faozan@coders.com"
+      />
+      <p>
+        <label for="motivasi">Motivasi belajar</label>
+      </p>
+      <textarea
+        name="motivasi"
+        id="motivasi"
+        rows="4"
+        placeholder="alasan anda...."
+      ></textarea>
+      <p></p>
+      <button type="submit">kirim pesan
+      <button type="reset">hapus
+    </form>
+  </body>
+</html>

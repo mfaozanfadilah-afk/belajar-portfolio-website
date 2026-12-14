@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <title>belajar-specificity</title>
+    <style>
+      a {
+        color: yellow;
+      }
+
+      a,
+      #main-link {
+        color: green;
+      }
+
+      a,
+      .btn-active {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <a id="main-link" class="btn-active" href="#">Klik saya</a>
+  </body>
+</html>

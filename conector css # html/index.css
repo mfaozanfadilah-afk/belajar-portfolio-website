@@ -1,0 +1,17 @@
+* {
+    margin: 0px
+    padding: 0px;
+    box-sizing: border-box
+}
+
+body {
+  background-color: #111111;
+  color: #daffde;
+}
+#portfolio-header {
+  background-color: #222222;
+  color: #deff9a;
+  border-bottom: 4px solid #deff9a;
+  padding: 20px;
+  
+}

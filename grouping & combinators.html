@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>grouping & combinators</title>
+        <style>
+            h1, h2, .brand-text {
+                color: red;
+                background-color: yellow;
+                font-size: 20px ;
+            }
+
+            .card p {
+                color: red;
+                background-color: yellow;
+                font-size: 20px ;
+                padding: 20px;
+            }
+
+            .section > p {
+                color: white;
+                background-color: black;
+                font-size: 25px ;
+                padding: 20px;
+                border: 5px solid orange;
+            }
+
+            .section > div > p { 
+                color: white;
+                background-color: black;
+                font-size: 25px ;
+                padding: 20px;
+                border: 5px solid orange;
+            }
+            
+            h1 + h2 {
+                color: brown;
+                background-color: black;
+                font-size: 25px ;
+                padding: 20px;
+                border: 5px solid orange;
+            }
+            
+            .intro ~ p{
+                color: brown;
+                background-color: black;
+                font-size: 25px ;
+                padding: 20px;
+                border: 5px solid orange;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>ini judul pertama</h1
+        <h2>ini judul kedua</h2>
+        <p class="brand-text">ini paragraf</p>
+
+
+        <div class="card">
+            <p>carrd pertama</p>
+            <div>
+                <p>card kedua</p>
+            </div>
+        </div>
+
+        <p>ini card diluar class=card</p>
+
+
+        <div class="section">
+            <p>ini adalah section</p>
+            <div>
+                <p>ini adalah section</p>
+            </div>
+        </div>
+
+
+        <h1>ini adalah penggunaan sibling</h1>
+        <h2>ini adalah penggunaan sibling</h2>
+        <h1>ini adalah penggunaan sibling</h1>
+
+
+        <div class="intro">
+            <p>ini adalah general sibling</p>
+            <p>ini adalah general sibling</p>
+        </div>
+
+        <p>ini adalah penggunaan general sibling diluar class=intro</p>
+    </body>
+</html>

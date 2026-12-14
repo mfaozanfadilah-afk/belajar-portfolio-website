@@ -1,0 +1,14 @@
+.judul-banner {
+  background-color: black;
+}
+h3 {
+  background-color: transparent;
+  color: white;
+}
+
+.hero-banner {
+  height: 400px;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2L7Br6uI8FHc4JgvlXgSpaf477si09nm7-SajnQDaDw&s=10);
+  background-repeat: no-repeat;
+  background-position: center;
+}

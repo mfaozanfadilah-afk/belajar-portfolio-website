@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+  <head>
+    <title>menyusun tata letak</title>
+    <style>
+      .site-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: black;
+        color: white;
+        padding: 0px 10px;
+        border-radius: 7px;
+      }
+
+      .nav-menu {
+        display: flex;
+        list-style: none;
+        gap: 20px;
+      }
+
+      .gallery-container {
+        display: flex;
+        flex-wrap: wrap;
+        grid-area: 15px;
+        width: 100%;
+      }
+
+      .gallery-item {
+        width: 30%;
+        grid-area: 1;
+        margin: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div style="font-size: 20pt; color: gold">Logo</div>
+      <nav class="nav-menu">
+        <p style="color: aqua">home</p>
+        <p>About</p>
+        <p>Contact</p>
+      </nav>
+    </header>
+    <br />
+    <main class="gallery-container">
+      <div
+        class="gallery-item"
+        style="height: 150px; background-color: red"
+      ></div>
+      <div
+        class="gallery-item"
+        style="height: 150px; background-color: green"
+      ></div>
+      <div
+        class="gallery-item"
+        style="height: 150px; background-color: blue"
+      ></div>
+      <div
+        class="gallery-item"
+        style="width: 100%; height: 150px; background-color: red"
+      ></div>
+    </main>
+  </body>
+</html>

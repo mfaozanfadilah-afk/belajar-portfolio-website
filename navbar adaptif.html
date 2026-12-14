@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width" initial-scale="1.0" />
+    <title>adaptif mobile frendly</title>
+    <style>
+      span {
+        background-color: red;
+        color: white;
+        padding: 20px;
+        width: 30%;
+      }
+
+      img {
+        background-size: cover;
+        width: 100%;
+      }
+
+      .site-header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        text-align: center;
+      }
+
+      .gallery-item {
+        margin-top: 40px;
+        margin-bottom: 20px;
+        width: 100%;
+      }
+
+      @media (min-width: 768px) {
+        .site-header {
+          flex-direction: row;
+          justify-content: space-between;
+        }
+      }
+
+      @media (min-width: 768px) {
+        .gallery-item {
+          margin-bottom: 0;
+          width: 30%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="site-header">
+      <span>home</span>
+      <span>about</span>
+      <span>contact</span>
+    </nav>
+
+    <main>
+      <div class="gallery-item">
+        <img src="images/kupu-kupu.png" />
+        <img src="images/kupu-kupu.png" />
+        <img src="images/kupu-kupu.png" />
+      </div>
+    </main>
+  </body>
+</html>

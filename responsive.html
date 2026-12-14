@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>responsive</title>
+    <style>
+      .container-grid {
+        display: flex;
+        flex-direction: column;
+        background-color: aqua;
+      }
+
+      .article-1 {
+        width: 50px;
+        height: 50px;
+        background-color: yellow;
+        margin: 10px;
+      }
+
+      .article-2 {
+        width: 50px;
+        height: 50px;
+        background-color: orange;
+        margin: 10px;
+      }
+
+      .article-3 {
+        width: 50px;
+        height: 50px;
+        background-color: red;
+        margin: 10px;
+      }
+
+      @media screen and (min-width: 760px) {
+        .container-grid {
+          background-color: blue;
+          display: flex;
+          flex-direction: row;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container-grid">
+      <div class="article-1"></div>
+      <div class="article-2"></div>
+      <div class="article-3"></div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <title>sizing & box-sizing</title>
+    <style>
+      body {
+        background-color: #333333;
+      }
+
+      .box-kuno {
+        box-sizing: content-box;
+        color: white;
+        width: 300px;
+        padding: 10px;
+        border: 4px solid yellow;
+      }
+
+      .box-modern {
+        box-sizing: border-box;
+        color: white;
+        width: 300px;
+        padding: 10px;
+        border: 4px solid yellow;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box-kuno">ini adalah box-kuno</div>
+    <div class="box-modern">ini adalah box-modern</div>
+  </body>
+</html>

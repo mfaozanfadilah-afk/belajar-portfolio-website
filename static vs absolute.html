@@ -1,0 +1,98 @@
+<!doctype html>
+<html>
+  <head>
+    <title>static vs absolute</title>
+    <style>
+      .kotak-praktik {
+        position: relative;
+        bottom: 150px;
+        top: -20px;
+        left: 50px;
+        background-color: violet;
+        width: 100px;
+        height: 100px;
+      }
+
+      .kotak-kaku {
+        position: static;
+        top: 50px;
+        top: 50px;
+        left: 50px;
+        background-color: red;
+        width: 100px;
+        height: 100px;
+      }
+
+      .kotak-geser {
+        position: relative;
+        bottom: 50px;
+        left: 50px;
+        background-color: blue;
+        width: 100px;
+        height: 100px;
+      }
+
+      .ikon-keranjang {
+        position: relative;
+        width: 100px;
+        height: 100px;
+        border-radius: 10%;
+        background-color: gray;
+      }
+
+      .badge-notif {
+        top: -5px;
+        right: -10px;
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        background-color: red;
+        border-radius: 50%;
+        color: white;
+        text-align: center;
+        font-weight: bold;
+      }
+
+      .kartu-produk {
+        width: 250px;
+        height: 250px;
+        position: relative;
+        background-color: yellow;
+        border-radius: 20px;
+      }
+
+      .badge-diskon {
+        position: absolute;
+        background-color: red;
+        color: black;
+        text-align: center;
+        font-weight: bold;
+        width: 70px;
+        height: 70px;
+        top: -5px;
+        right: 20px;
+        border-radius: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="kotak-praktik"></div>
+    <div class="kotak-kaku"></div>
+    <div class="kotak-geser"></div>
+
+    <hr />
+
+    <div class="ikon-keranjang">
+      <div class="badge-notif">1</div>
+    </div>
+
+    <br />
+
+    <div class="kartu-produk">
+      <div class="badge-diskon">diskon 20%</div>
+    </div>
+  </body>
+</html>

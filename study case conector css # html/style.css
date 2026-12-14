@@ -1,0 +1,24 @@
+:root {
+  --bg-color: #c60eeb;
+  --text-color: #fa1b0b;
+  --primary-color: #fafdf7;
+}
+
+body {
+  background-color: var(--primary-color);
+  color: #white;
+}
+#portfolio-header {
+  background-color: var(--bg-color);
+  color: gold;
+  border-bottom: 3px solid #0b0b;
+  padding: 20px;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+p {
+  color: var(--text-color);
+  margin-bottom: 18px;
+}

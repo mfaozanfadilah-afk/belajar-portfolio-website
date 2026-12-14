@@ -1,0 +1,118 @@
+<!doctype html>
+<html>
+  <head>
+    <title>cross axis</title>
+    <style>
+      .container-pusat {
+        display: flex;
+        height: 180px;
+        align-items: center;
+        background-color: black;
+      }
+
+      .container-bawah {
+        display: flex;
+        height: 180px;
+        align-items: flex-end;
+        background-color: black;
+      }
+
+      .container-group {
+        display: flex;
+        height: 180px;
+        align-items: flex-start;
+        background-color: black;
+      }
+
+      .kotak-kedua {
+        align-self: self-end;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container-pusat">
+      <div
+        style="
+          height: 30px;
+          width: 50px;
+          background-color: red;
+          margin-right: 10px;
+        "
+      ></div>
+      <div
+        style="
+          height: 60px;
+          width: 50px;
+          background-color: green;
+          margin-right: 10px;
+        "
+      ></div>
+      <div
+        style="
+          height: 80px;
+          width: 50px;
+          background-color: blue;
+          margin-right: 10px;
+        "
+      ></div>
+    </div>
+    <br />
+
+    <div class="container-bawah">
+      <div
+        style="
+          height: 30px;
+          width: 50px;
+          background-color: red;
+          margin-right: 10px;
+        "
+      ></div>
+      <div
+        style="
+          height: 60px;
+          width: 50px;
+          background-color: green;
+          margin-right: 10px;
+        "
+      ></div>
+      <div
+        style="
+          height: 80px;
+          width: 50px;
+          background-color: blue;
+          margin-right: 10px;
+        "
+      ></div>
+    </div>
+    <br />
+
+    <div class="container-group">
+      <div
+        class="kotak-kedua"
+        style="
+          height: 30px;
+          width: 50px;
+          background-color: red;
+          margin-right: 10px;
+        "
+      ></div>
+      <div
+        style="
+          height: 60px;
+          width: 50px;
+          background-color: green;
+          margin-right: 10px;
+        "
+      ></div>
+      <div
+        style="
+          height: 80px;
+          width: 50px;
+          background-color: blue;
+          margin-right: 10px;
+        "
+      ></div>
+    </div>
+    <br />
+  </body>
+</html>

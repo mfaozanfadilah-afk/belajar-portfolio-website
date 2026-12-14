@@ -1,0 +1,54 @@
+:root {
+  --warna-utama: white;
+  --heading-utama: 50pt;
+  --bg-color: #685f5f;
+  --text-color: gold;
+}
+body {
+  background-color: var(--bg-color);
+}
+
+.kartu-produk {
+  background-color: var(--warna-utama);
+  transition: all 0.3s ease;
+  height: 100px;
+  font-size: var(--heading-utama);
+}
+
+.kartu-produk:hover {
+  color: var(--text-color);
+  background-color: black;
+  transform: translateY(-5px);
+}
+
+.form-ketik {
+  font-size: 10pt;
+}
+
+.form-ketik:focus {
+  font-size: 20pt;
+}
+
+.btn-submit {
+  background-color: black;
+  color: white;
+  transition: background-color 1.05 ease;
+}
+
+.btn-submit:hover {
+  background-color: white;
+  color: black;
+  transform: scale(1.05);
+}
+
+.btn-submit:active {
+  background-color: violet;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.5);
+  transform: scale(0.95);
+}
+
+.input-form {
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}

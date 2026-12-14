@@ -1,0 +1,11 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+  color: yellow;
+}
+
+.navlink {
+  display: flex;
+  gap: 20px;
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html>
+  <head>
+    <title>pseudo classess</title>
+    <style>
+      :root {
+        --warna-utama: #a3ff0f;
+        --heading-utama: 50pt;
+      }
+      .kartu-produk {
+        background-color: var(--warna-utama);
+        transition: all 0.3s ease;
+        height: 100px;
+        font-size: var(--heading-utama);
+      }
+
+      .kartu-produk:hover {
+        background-color: aqua;
+        transform: translateY(-5px);
+      }
+
+      .tombol-bayar {
+        background-color: var(--warna-utama);
+        box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.5);
+      }
+
+      .tombol-bayar:active {
+        background-color: red;
+        box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.5);
+        transform: scale(0.95);
+      }
+
+      .form-ketik {
+        font-size: 10pt;
+      }
+
+      .form-ketik:focus {
+        font-size: 20pt;
+      }
+
+      .btn-submit {
+        background-color: black;
+        color: white;
+        transition: background-color 0.3s ease;
+      }
+
+      .btn-submit:hover {
+        background-color: white;
+        color: black;
+        transform: scale(1.05);
+      }
+
+      .btn-submit:active {
+        background-color: var(--warna-utama);
+        box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.5);
+        transform: scale(0.95);
+      }
+
+      .input-form {
+        transition:
+          border-color 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="kartu-produk">heading utama</div>
+    <br />
+    <button class="tombol-bayar">tombol-bayar</button>
+    <br />
+    <br />
+    <input type="text" class="form-ketik" class="input-form" />
+    <br />
+    <br />
+    <button class="btn-submit">btn-submit</button>
+  </body>
+</html>

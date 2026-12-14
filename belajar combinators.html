@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <title>belajar combinators</title>
+    <style>
+      ul,
+      ol {
+        color: red;
+        background-color: yellow;
+        font-size: 20px;
+        border: 2px solid black;
+      }
+
+      .card > p {
+        border: 5px solid black;
+        color: black;
+        background-color: white;
+        font-size: 25px;
+        padding: 20px;
+      }
+
+      .card > div > p {
+        border: 5px solid black;
+        color: black;
+        background-color: gray;
+        font-size: 25px;
+        padding: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <ul>
+      <li>ini adalah list ul</li>
+      <li>ini adalah list ul</li>
+      <li>
+        ini adalah list ul
+        <ol>
+          <li>ini adalah list ol didalam list ul</li>
+          <li>ini adalah list ol didalam list ul</li>
+        </ol>
+      </li>
+    </ul>
+    <div class="card">
+      <p>ini adalah paragraf berwarna putih solid</p>
+      <div>
+        <p>ini adalah paragraf berwarna abu-abu</p>
+      </div>
+    </div>
+  </body>
+</html>
