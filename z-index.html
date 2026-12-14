@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <head>
+    <title>z-index</title>
+    <style>
+      .kotak-merah {
+        position: absolute;
+        z-index: 1;
+        background-color: red;
+        top: 20px;
+        left: 20px;
+        width: 100px;
+        height: 100px;
+      }
+
+      .kotak-biru {
+        position: absolute;
+        z-index: 2;
+        background-color: blue;
+        top: 60px;
+        left: 60px;
+        width: 100px;
+        height: 100px;
+      }
+
+      .kotak-ungu {
+        position: absolute;
+        z-index: 1;
+        background-color: rgb(255, 0, 191);
+        top: 100px;
+        left: 100px;
+        width: 100px;
+        height: 100px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="kotak-merah"></div>
+    <div class="kotak-biru"></div>
+    <div class="kotak-ungu"></div>
+  </body>
+</html>
